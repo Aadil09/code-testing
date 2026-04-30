@@ -1,0 +1,16 @@
+{
+  "test": {
+    "username": "hlisteamUDB",
+    "password": "b6tS>Tv9mQ47syr]<FI4A,kEwrDaFvK6",
+    "database": "chattiq",
+    "host": "ls-6a16584603101c40a7ec58dd041710d20fc6ff55.ct7youvpvruy.ap-south-1.rds.amazonaws.com",
+    "dialect": "mysql"
+  },
+  "development": {
+    "username": "root",
+    "password": "",
+    "database": "chattiq",
+    "host": "localhost",
+    "dialect": "mysql"
+  }
+}
