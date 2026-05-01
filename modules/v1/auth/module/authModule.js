@@ -13,7 +13,6 @@ const authModule = {
             }
 
             const whereClause = { password, is_deleted: 0 };
-            console.log('whereClause', whereClause);
             if (email) whereClause.email = email;
             else { whereClause.mobile_number = mobile_number; whereClause.country_code = country_code; }
 

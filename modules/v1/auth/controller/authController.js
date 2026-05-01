@@ -17,7 +17,6 @@ const authController = {
     },
 
     async logout(request, res) {
-        console.log('logout controller');
         return authModule.logout(request, res);
     },
 
